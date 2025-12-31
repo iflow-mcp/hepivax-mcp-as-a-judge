@@ -1,5 +1,5 @@
 [project]
-name = "mcp-as-a-judge"
+name = "iflow-mcp_hepivax_mcp-as-a-judge"
 version = "0.5.0"
 description = "MCP as a Judge: a behavioral MCP that strengthens AI coding assistants via explicit LLM evaluations"
 readme = "README.md"
@@ -43,14 +43,14 @@ Issues = "https://github.com/OtherVibes/mcp-as-a-judge/issues"
 Documentation = "https://github.com/OtherVibes/mcp-as-a-judge#readme"
 
 [project.scripts]
-mcp-as-a-judge = "mcp_as_a_judge.server:main"
+iflow-mcp-hepivax-mcp-as-a-judge = "iflow_mcp_hepivax_mcp_as_a_judge.server:main"
 
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/mcp_as_a_judge"]
+packages = ["src/iflow_mcp_hepivax_mcp_as_a_judge"]
 
 [tool.uv]
 dev-dependencies = [
@@ -76,7 +76,7 @@ dependencies = [
 
 [tool.hatch.envs.default.scripts]
 test = "pytest {args:tests}"
-test-cov = "pytest --cov=src/mcp_as_a_judge {args:tests}"
+test-cov = "pytest --cov=src/iflow_mcp_hepivax_mcp_as_a_judge {args:tests}"
 lint = "ruff check {args:src tests}"
 format = "ruff format {args:src tests}"
 format-check = "ruff format --check {args:src tests}"
